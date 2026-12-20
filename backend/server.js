@@ -31,6 +31,11 @@ app.get("/api/products", (req, res) => {
       price: 50000
     },
     {
+      id: 3,
+      name: "Monitor",
+      price: 10000
+    },
+    {
       id: 2,
       name: "Mobile",
       price: 20000
