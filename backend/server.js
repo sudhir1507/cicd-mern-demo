@@ -9,7 +9,7 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.json({
     success: true,
-    message: "Welcome to our Electronics Store"
+    message: "Welcome to our Shopping Website"
   });
 });
 
