@@ -9,7 +9,7 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.json({
     success: true,
-    message: "MERN CI/CD API is running!"
+    message: "Welcome to our E-commerce App"
   });
 });
 
