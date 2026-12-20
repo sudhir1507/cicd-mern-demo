@@ -23,7 +23,20 @@ app.get("/api/users", (req, res) => {
 app.get("/health", (req, res) => {
   res.status(200).json({ status: "OK" });
 });
-
+app.get("/api/products", (req, res) => {
+  res.json([
+    {
+      id: 1,
+      name: "Laptop",
+      price: 50000
+    },
+    {
+      id: 2,
+      name: "Mobile",
+      price: 20000
+    }
+  ]);
+});
 module.exports = app;
 
 if (require.main === module) {
